@@ -99,6 +99,19 @@ npm run test
 
 ---
 
+## 📖 Documentação da API (Swagger)
+
+O projeto utiliza **Swagger (OpenAPI 3.0)** para documentação interativa das rotas. Com o backend rodando, você pode acessar:
+
+📍 **Swagger UI:** [http://localhost:3000/api](http://localhost:3000/api)
+
+Através desta interface, é possível:
+- Visualizar todos os endpoints disponíveis.
+- Consultar os modelos de dados (Schemas).
+- Realizar testes de chamadas (incluindo upload de PDFs) sem necessidade de ferramentas externas como Postman ou Insomnia.
+
+---
+
 
 
 Desenvolvido com 💙 por Everton Luis da Silva utilizando a tecnologia Google Antigravity.
